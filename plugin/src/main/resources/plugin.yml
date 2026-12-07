@@ -1,0 +1,102 @@
+name: Vorax
+version: 1.0.0
+main: net.vorax.Vorax
+api-version: '1.21'
+description: Competitive PvP network plugin (verification, accounts, ranked queues, social)
+
+commands:
+  register:
+    description: Register an account
+    usage: /register <username> <password> <password>
+
+  login:
+    description: Log in
+    usage: /login <username> <password>
+
+  verify:
+    description: Answer the human check (fallback if dialogs fail)
+    usage: /verify <answer> <code>
+
+  link:
+    description: Link a website account
+    usage: /link <code>
+
+  recover:
+    description: Reset your password (needs verified Minecraft UUID)
+    usage: /recover <newpassword>
+
+  menu:
+    description: Open the main menu
+
+  party:
+    description: Party commands
+    usage: /party <create|invite|accept|leave|list|kick|transfer> [player]
+
+  pc:
+    description: Party chat
+    usage: /pc <message>
+
+  friend:
+    description: Friends
+    usage: /friend <list|add|accept|decline|remove|block> [player]
+
+  msg:
+    description: Private message
+    aliases: [m, w, tell]
+    usage: /msg <player> <message>
+
+  reply:
+    description: Reply to last private message
+    aliases: [r]
+    usage: /reply <message>
+
+  ignore:
+    description: Block a player
+    aliases: [block]
+    usage: /ignore <player>
+
+  unblock:
+    description: Unblock a player
+    usage: /unblock <player>
+
+  report:
+    description: Report a player
+    usage: /report [player]
+
+  reports:
+    description: Staff report manager
+    permission: vorax.staff
+
+  punish:
+    description: Punish a player
+    permission: vorax.staff
+    usage: /punish <player> <ban|mute|warn|kick> <duration|perm> <reason...>
+
+  sc:
+    description: Staff chat
+    permission: vorax.staff
+    usage: /sc <message>
+
+  spectate:
+    description: Spectate a match
+    usage: /spectate <player>
+
+  duel:
+    description: Duel a player
+    usage: /duel <player> <kit> | /duel accept
+
+  leavequeue:
+    description: Leave the queue
+
+  vorax:
+    description: Admin command
+    permission: vorax.admin
+    usage: /vorax <reload|maintenance|restart|kits|setlobby>
+
+permissions:
+  vorax.staff:
+    default: op
+  vorax.admin:
+    default: op
+  vorax.maintenance.bypass:
+    default: op
