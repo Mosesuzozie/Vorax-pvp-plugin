@@ -1,0 +1,38 @@
+api:
+  url: "http://127.0.0.1:3000/v1"
+  key: "CHANGE_ME_SAME_AS_BACKEND_SERVER_KEY"
+
+require-online-mode: true
+maintenance: false
+auth-timeout-seconds: 180
+join-throttle-per-minute: 6
+
+lobby:
+  world: "world"
+  x: 0.5
+  y: 65.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+arenas:
+  arena1:
+    world: "world"
+    spawn1:
+      x: 100.5
+      y: 65.0
+      z: 100.5
+      yaw: 90.0
+    spawn2:
+      x: 120.5
+      y: 65.0
+      z: 100.5
+      yaw: -90.0
+
+countdown-seconds: 5
+afk-forfeit-seconds: 45
+
+anticheat:
+  max-reach: 4.0
+  max-cps: 22
+  alert-vl: 5
